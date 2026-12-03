@@ -31,7 +31,126 @@
   </div>
 </header>
 
+<main class="container">
 
+  <section class="page-banner">
+    <h1>Find the Support You Need</h1>
+    <p>Explore local services, activities and resources
+       for your wellbeing.</p>
+  </section>
+
+  <section class="directory" aria-label="Service directory">
+
+    <label for="service-search">Search services</label>
+    <input id="service-search" type="search"
+      placeholder="Search counselling, fitness, family support...">
+
+    <div class="service-filters" role="group" aria-label="Filter services">
+      <button class="filter-btn active" data-filter="all"
+        type="button" aria-pressed="true">All Services</button>
+      <button class="filter-btn" data-filter="mental"
+        type="button" aria-pressed="false">Mental Health</button>
+      <button class="filter-btn" data-filter="physical"
+        type="button" aria-pressed="false">Physical Activity</button>
+      <button class="filter-btn" data-filter="family"
+        type="button" aria-pressed="false">Family Support</button>
+      <button class="filter-btn" data-filter="workshops"
+        type="button" aria-pressed="false">Workshops</button>
+    </div>
+
+    <div class="directory-grid">
+
+      <article class="service-card" data-category="mental">
+        <span class="service-icon" aria-hidden="true">🧠</span>
+        <h2>Mental Health</h2>
+        <p>Counselling, peer support and emotional wellbeing resources.</p>
+        <ul>
+          <li>Counselling</li>
+          <li>Peer support</li>
+          <li>Wellbeing information</li>
+        </ul>
+        <a href="contact.html">Ask About This Service →</a>
+      </article>
+
+      <article class="service-card" data-category="physical">
+        <span class="service-icon" aria-hidden="true">🏃</span>
+        <h2>Physical Activity</h2>
+        <p>Find fitness classes and walking groups for your wellbeing.</p>
+        <ul>
+          <li>Exercise classes</li>
+          <li>Walking groups</li>
+          <li>Community fitness</li>
+        </ul>
+        <a href="contact.html">Ask About This Service →</a>
+      </article>
+
+      <article class="service-card" data-category="family">
+        <span class="service-icon" aria-hidden="true">👨‍👩‍👧</span>
+        <h2>Family Support</h2>
+        <p>Explore parenting support and activities for families.</p>
+        <ul>
+          <li>Parenting advice</li>
+          <li>Family activities</li>
+          <li>Community resources</li>
+        </ul>
+        <a href="contact.html">Ask About This Service →</a>
+      </article>
+
+      <article class="service-card" data-category="workshops">
+        <span class="service-icon" aria-hidden="true">🎨</span>
+        <h2>Community Workshops</h2>
+        <p>Join creative sessions and community learning activities.</p>
+        <ul>
+          <li>Creative activities</li>
+          <li>Learning sessions</li>
+          <li>Community groups</li>
+        </ul>
+        <a href="events.html">Explore Workshops →</a>
+      </article>
+
+    </div>
+
+    <p id="no-results" hidden role="status">
+      No matching services found. Try another search or category.
+    </p>
+    <p class="demo-note">
+      Service information is illustrative for this student prototype.
+    </p>
+  </section>
+
+  <section class="help-banner">
+    <h2>Need help finding a service?</h2>
+    <p>Visit our Contact page for guidance and further information.</p>
+    <a href="contact.html" class="btn btn-primary">Contact Support →</a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <h2>Community Connect</h2>
+      <p>Connecting people with local services,
+         wellbeing activities and community support.</p>
+    </div>
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="news.html">Community News</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h3>Support</h3>
+      <ul><li><a href="contact.html">Contact Us</a></li></ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 CommunityConnect. Student project prototype.</p>
+  </div>
+</footer>
 
 </body>
 </html>
