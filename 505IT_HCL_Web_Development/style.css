@@ -1,0 +1,106 @@
+
+/* CommunityConnect | Responsive Styles */
+
+:root {
+  --dark: #103f33;
+  --green: #176b60;
+  --cream: #f7f3ec;
+  --sage: #e5eee5;
+  --border: #d9e5de;
+  --shadow: 0 4px 20px #00000014;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--dark);
+  font: 16px/1.6 Arial, sans-serif;
+}
+
+.container { width: min(92%, 1200px); margin-inline: auto; }
+
+img { display: block; max-width: 100%; }
+
+h1, h2, h3 { line-height: 1.2; }
+h2 { font-size: clamp(1.7rem, 3vw, 2.25rem); }
+a { color: var(--green); }
+
+/* Header */
+.nav-container, .nav-links, .hero-buttons, .section-heading {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-container, .section-heading { justify-content: space-between; }
+.nav-container { padding: 1.25rem 0; }
+
+.logo {
+  color: var(--dark);
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav-links { list-style: none; padding: 0; margin: 0; }
+
+.nav-links a {
+  color: var(--dark);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.menu-toggle { display: none; }
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 2.5rem;
+  padding: 3rem;
+  margin-top: 2rem;
+  background: var(--sage);
+  border-radius: 1rem;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  margin: 0;
+}
+
+.hero p { font-size: 1.125rem; }
+
+.hero-image img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+.hero-buttons { flex-wrap: wrap; gap: 1rem; }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: .75rem 1.5rem;
+  border-radius: .6rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background .2s, transform .2s;
+}
+
