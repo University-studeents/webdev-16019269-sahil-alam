@@ -1,6 +1,6 @@
 
 /* CommunityConnect | Responsive Styles */
-
+/*home page*/
 :root {
   --dark: #103f33;
   --green: #176b60;
@@ -104,3 +104,266 @@ a { color: var(--green); }
   transition: background .2s, transform .2s;
 }
 
+.btn-primary { background: var(--green); color: white; }
+.btn-primary:hover { background: var(--dark); color: white; }
+.btn-secondary { background: white; border: 2px solid var(--green); }
+
+.btn:hover { transform: translateY(-2px); }
+
+/* Service and event cards */
+.services-section, .events-section { padding: 3rem 0; }
+
+.services-grid, .events-grid, .footer-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.services-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.events-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.service-card, .event-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.service-card, .event-content { padding: 1.5rem; }
+.service-icon { font-size: 2rem; }
+.event-card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+
+.service-card a, .event-card a, .section-link {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.service-card a:hover, .event-card a:hover { text-decoration: underline; }
+.event-category { color: var(--green); font-weight: 700; }
+.demo-note { font-size: .875rem; }
+
+/* News */
+.news-preview {
+  padding: 2.5rem;
+  margin-bottom: 4rem;
+  background: var(--sage);
+  border-radius: 1rem;
+}
+
+/* Footer */
+.site-footer {
+  padding: 3rem 0 1.5rem;
+  background: var(--dark);
+  color: white;
+}
+
+.footer-grid { grid-template-columns: 2fr 1fr 1fr; }
+.site-footer a, .site-footer h2, .site-footer h3 { color: white; }
+.footer-links ul { list-style: none; padding: 0; }
+
+.footer-bottom {
+  border-top: 1px solid #ffffff40;
+  padding-top: 1rem;
+  margin-top: 2rem;
+}
+
+/* Accessibility */
+:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+
+/* Tablet */
+@media (max-width: 900px) {
+  .services-grid, .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero { padding: 2rem; gap: 1.5rem; }
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .nav-container { flex-wrap: wrap; }
+
+  .menu-toggle {
+    display: block;
+    margin-left: auto;
+    min-width: 44px;
+    min-height: 44px;
+    border: 1px solid var(--dark);
+    border-radius: .5rem;
+    background: white;
+    cursor: pointer;
+  }
+
+  #main-navigation { display: none; width: 100%; }
+  #main-navigation.open { display: block; }
+  .nav-links { flex-direction: column; align-items: flex-start; }
+
+  .hero, .services-grid, .events-grid, .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero { padding: 1.5rem; margin-top: 1rem; }
+  .hero p { font-size: 1rem; }
+  .hero-buttons { flex-direction: column; align-items: stretch; }
+  .services-section, .events-section { padding: 2rem 0; }
+  .news-preview { padding: 1.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn { transition: none; }
+  .btn:hover { transform: none; }
+}
+
+
+
+/* Services Page */
+
+/* ===== COMMUNITYCONNECT SERVICES PAGE ===== */
+
+.page-banner {
+  background: var(--sage);
+  padding: 40px;
+  margin: 32px 0;
+  border-radius: 16px;
+}
+
+.page-banner h1 {
+  font-size: clamp(30px, 4vw, 42px);
+  margin: 0 0 10px;
+}
+
+.page-banner p {
+  margin: 0;
+  color: #486257;
+  font-size: 17px;
+}
+
+/* Search */
+.directory {
+  margin: 32px 0 48px;
+}
+
+.directory > label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+#service-search {
+  display: block;
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 18px;
+  border: 1px solid #D9E5DE;
+  border-radius: 10px;
+  background: white;
+  font: inherit;
+}
+
+/* Category filters */
+.service-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0 32px;
+}
+
+.filter-btn {
+  min-height: 44px;
+  padding: 10px 18px;
+  border: 1px solid #D9E5DE;
+  border-radius: 30px;
+  background: var(--sage);
+  color: var(--dark);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-btn.active,
+.filter-btn[aria-pressed="true"] {
+  background: var(--green);
+  border-color: var(--green);
+  color: white;
+}
+
+.filter-btn:hover {
+  border-color: var(--green);
+}
+
+/* Service cards */
+.directory-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.directory-grid .service-card {
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  background: white;
+  border: 1px solid #D9E5DE;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px #00000014;
+}
+
+.directory-grid .service-card h2 {
+  font-size: 23px;
+  margin: 10px 0;
+}
+
+.directory-grid .service-card p {
+  color: #486257;
+  margin: 0 0 12px;
+}
+
+.directory-grid .service-card ul {
+  padding-left: 22px;
+  margin-bottom: 24px;
+}
+
+.directory-grid .service-card li {
+  margin-bottom: 6px;
+}
+
+.directory-grid .service-card a {
+  margin-top: auto;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.directory-grid .service-card a:hover {
+  text-decoration: underline;
+}
+
+/* Support banner */
+.help-banner {
+  background: var(--sage);
+  padding: 32px;
+  border-radius: 16px;
+  margin-bottom: 64px;
+}
+
+.help-banner h2 {
+  margin: 0 0 10px;
+}
+
+/* Hide filtered services */
+[hidden] {
+  display: none !important;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .page-banner,
+  .help-banner {
+    padding: 24px;
+  }
+
+  .directory-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .directory-grid .service-card {
+    padding: 20px;
+  }
+}
