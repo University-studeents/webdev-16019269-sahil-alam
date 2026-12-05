@@ -1,6 +1,6 @@
 
 /* CommunityConnect - Mobile Navigation */
-
+/*home page*/
 const menuBtn = document.querySelector(".menu-toggle");
 const nav = document.querySelector("#main-navigation");
 
@@ -37,4 +37,51 @@ if (menuBtn && nav) {
             menuBtn.focus();
         }
     });
+}
+
+
+
+
+/* Services search and category filters */
+
+const search = document.querySelector("#service-search");
+const filters = document.querySelectorAll(".filter-btn");
+const cards = document.querySelectorAll(".directory-grid .service-card");
+const noResults = document.querySelector("#no-results");
+
+if (search && cards.length) {
+  let category = "all";
+
+  function updateServices() {
+    const query = search.value.trim().toLowerCase();
+    let matches = 0;
+
+    cards.forEach(card => {
+      const correctCategory =
+        category === "all" || card.dataset.category === category;
+      const correctSearch = card.textContent.toLowerCase().includes(query);
+      const visible = correctCategory && correctSearch;
+
+      card.hidden = !visible;
+      if (visible) matches++;
+    });
+
+    if (noResults) noResults.hidden = matches > 0;
+  }
+
+  search.addEventListener("input", updateServices);
+
+  filters.forEach(button => {
+    button.addEventListener("click", () => {
+      category = button.dataset.filter;
+
+      filters.forEach(filter => {
+        const selected = filter === button;
+        filter.classList.toggle("active", selected);
+        filter.setAttribute("aria-pressed", String(selected));
+      });
+
+      updateServices();
+    });
+  });
 }
