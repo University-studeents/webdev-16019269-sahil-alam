@@ -85,3 +85,53 @@ if (search && cards.length) {
     });
   });
 }
+
+
+/* Events Search and Filters */
+
+{
+  const search = document.querySelector("#event-search");
+  const date = document.querySelector("#event-date");
+  const buttons = document.querySelectorAll(".event-filter");
+  const cards = document.querySelectorAll(".events-grid .event-card");
+  const empty = document.querySelector("#event-no-results");
+
+  if (search && date && cards.length) {
+    let category = "all";
+
+    function updateEvents() {
+      let count = 0;
+      const query = search.value.trim().toLowerCase();
+
+      cards.forEach(card => {
+        const matches =
+          (category === "all" ||
+           card.dataset.category === category) &&
+          (!date.value || card.dataset.date === date.value) &&
+          card.textContent.toLowerCase().includes(query);
+
+        card.hidden = !matches;
+        if (matches) count++;
+      });
+
+      if (empty) empty.hidden = count > 0;
+    }
+
+    search.addEventListener("input", updateEvents);
+    date.addEventListener("change", updateEvents);
+
+    buttons.forEach(button => {
+      button.addEventListener("click", () => {
+        category = button.dataset.filter;
+
+        buttons.forEach(b => {
+          const active = b === button;
+          b.classList.toggle("active", active);
+          b.setAttribute("aria-pressed", String(active));
+        });
+
+        updateEvents();
+      });
+    });
+  }
+}
