@@ -1,0 +1,442 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Discover community activities, wellbeing workshops and events with CommunityConnect.">
+
+    <title>Events & Workshops | CommunityConnect</title>
+
+    <!-- Shared website CSS and JavaScript -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header">
+        <div class="container nav-container">
+
+            <a href="Home.html" class="logo">
+                Community Connect
+            </a>
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="main-navigation">
+                ☰
+            </button>
+
+            <nav id="main-navigation" aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li>
+                        <a href="Home.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="services.html">Services</a>
+                    </li>
+                    <li>
+                        <a href="events.html" aria-current="page">Events</a>
+                    </li>
+                    <li>
+                        <a href="news.html">News</a>
+                    </li>
+                    <li>
+                        <a href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main class="container">
+
+        <!-- EVENTS PAGE BANNER -->
+        <section class="page-banner">
+
+            <h1>Community Events &amp; Workshops</h1>
+
+            <p>
+                Discover upcoming community activities,
+                learn new skills and connect with your community.
+            </p>
+
+        </section>
+
+
+        <!-- SEARCH AND FILTER CONTROLS -->
+        <section class="events-directory"
+                 aria-label="Find community events">
+
+            <div class="event-tools">
+
+                <div class="search-group">
+
+                    <label for="event-search">
+                        Search Events
+                    </label>
+
+                    <input
+                        id="event-search"
+                        type="search"
+                        placeholder="Search yoga, workshops, family activities..."
+                    >
+
+                </div>
+
+                <div class="date-group">
+
+                    <label for="event-date">
+                        Choose Date
+                    </label>
+
+                    <input
+                        id="event-date"
+                        type="date"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- EVENT CATEGORY FILTERS -->
+            <div class="event-filters"
+                 role="group"
+                 aria-label="Filter events by category">
+
+                <button
+                    class="event-filter active"
+                    type="button"
+                    data-filter="all"
+                    aria-pressed="true">
+                    All Events
+                </button>
+
+                <button
+                    class="event-filter"
+                    type="button"
+                    data-filter="fitness"
+                    aria-pressed="false">
+                    Fitness
+                </button>
+
+                <button
+                    class="event-filter"
+                    type="button"
+                    data-filter="wellbeing"
+                    aria-pressed="false">
+                    Mental Wellbeing
+                </button>
+
+                <button
+                    class="event-filter"
+                    type="button"
+                    data-filter="family"
+                    aria-pressed="false">
+                    Family
+                </button>
+
+                <button
+                    class="event-filter"
+                    type="button"
+                    data-filter="workshops"
+                    aria-pressed="false">
+                    Workshops
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- UPCOMING EVENTS -->
+        <section class="events-section"
+                 aria-labelledby="upcoming-heading">
+
+            <div class="section-heading">
+                <h2 id="upcoming-heading">
+                    Upcoming Events
+                </h2>
+            </div>
+
+
+            <div class="events-grid">
+
+                <!-- EVENT 1: COMMUNITY YOGA -->
+                <article
+                    class="event-card"
+                    data-category="fitness"
+                    data-date="2026-12-12">
+
+                    <img
+                        src="images/community-yoga.png"
+                        alt="A group taking part in an outdoor community yoga session"
+                        loading="lazy"
+                    >
+
+                    <div class="event-content">
+
+                        <span class="event-category">
+                            Health &amp; Fitness
+                        </span>
+
+                        <h3>Community Yoga</h3>
+
+                        <p>
+                            📅 12 December 2026
+                        </p>
+
+                        <p>
+                            🕙 10:00 AM – 11:30 AM
+                        </p>
+
+                        <p>
+                            📍 Community Centre
+                        </p>
+
+                        <p>
+                            A friendly yoga session suitable for
+                            different experience levels.
+                        </p>
+
+                        <a
+                            href="booking.html?event=yoga"
+                            class="btn btn-primary">
+                            Register Now &rarr;
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- EVENT 2: WELLBEING WORKSHOP -->
+                <article
+                    class="event-card"
+                    data-category="wellbeing"
+                    data-date="2026-12-13">
+
+                    <img
+                        src="images/wellbeing-workshop.png"
+                        alt="People participating in a community wellbeing workshop"
+                        loading="lazy"
+                    >
+
+                    <div class="event-content">
+
+                        <span class="event-category">
+                            Mental Wellbeing
+                        </span>
+
+                        <h3>Wellbeing Workshop</h3>
+
+                        <p>
+                            📅 13 December 2026
+                        </p>
+
+                        <p>
+                            🕑 2:00 PM – 3:30 PM
+                        </p>
+
+                        <p>
+                            📍 Community Hub
+                        </p>
+
+                        <p>
+                            Learn practical wellbeing strategies
+                            and connect with other community members.
+                        </p>
+
+                        <a
+                            href="booking.html?event=workshop"
+                            class="btn btn-primary">
+                            Register Now &rarr;
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- EVENT 3: FAMILY ACTIVITY DAY -->
+                <article
+                    class="event-card"
+                    data-category="family"
+                    data-date="2026-12-19">
+
+                    <img
+                        src="images/family activity.png"
+                        alt="Family members participating in a community activity"
+                        loading="lazy"
+                    >
+
+                    <div class="event-content">
+
+                        <span class="event-category">
+                            Family
+                        </span>
+
+                        <h3>Family Activity Day</h3>
+
+                        <p>
+                            📅 19 December 2026
+                        </p>
+
+                        <p>
+                            🕚 11:00 AM – 1:00 PM
+                        </p>
+
+                        <p>
+                            📍 Community Centre
+                        </p>
+
+                        <p>
+                            Enjoy creative activities designed
+                            for families to spend time together.
+                        </p>
+
+                        <a
+                            href="booking.html?event=family"
+                            class="btn btn-primary">
+                            Register Now &rarr;
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- EVENT 4: CREATIVE WORKSHOP -->
+                <article
+                    class="event-card"
+                    data-category="workshops"
+                    data-date="2026-12-20">
+
+                    <img
+                        src="images/community workshop.png"
+                        alt="People working together during a community creative workshop"
+                        loading="lazy"
+                    >
+
+                    <div class="event-content">
+
+                        <span class="event-category">
+                            Workshops
+                        </span>
+
+                        <h3>Creative Community Workshop</h3>
+
+                        <p>
+                            📅 20 December 2026
+                        </p>
+
+                        <p>
+                            🕑 2:00 PM – 4:00 PM
+                        </p>
+
+                        <p>
+                            📍 Community Hub
+                        </p>
+
+                        <p>
+                            Take part in creative activities
+                            and meet people in your community.
+                        </p>
+
+                        <a
+                            href="booking.html?event=creative"
+                            class="btn btn-primary">
+                            Register Now &rarr;
+                        </a>
+
+                    </div>
+                </article>
+
+            </div>
+
+
+            <!-- NO RESULTS MESSAGE -->
+            <p id="event-no-results"
+               role="status"
+               hidden>
+                No matching events found.
+                Try another search, category or date.
+            </p>
+
+            <p class="demo-note">
+                These are fictional events for this student project.
+                Dates and venues are illustrative.
+                No real bookings are available.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <h2>Community Connect</h2>
+
+                <p>
+                    Connecting people with local services,
+                    wellbeing activities and community support.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="news.html">Community News</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Support</h3>
+
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="contact.html">Get Help</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <div class="container footer-bottom">
+
+            <p>
+                &copy; 2026 CommunityConnect.
+                Student project prototype.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
