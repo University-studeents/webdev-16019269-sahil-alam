@@ -367,3 +367,85 @@ a { color: var(--green); }
     padding: 20px;
   }
 }
+
+
+/*Events search and filters*/
+
+
+/* Events Page */
+
+.events-directory { margin: 2rem 0; }
+
+.event-tools {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+}
+
+.event-tools label {
+  display: block;
+  margin-bottom: .5rem;
+  font-weight: 600;
+}
+
+.event-tools input {
+  width: 100%;
+  min-height: 50px;
+  padding: .75rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: .7rem;
+  background: white;
+  font: inherit;
+}
+
+.event-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.5rem;
+}
+
+.event-filter {
+  min-height: 44px;
+  padding: .65rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 2rem;
+  background: var(--sage);
+  color: var(--dark);
+  font: inherit;
+  cursor: pointer;
+}
+
+.event-filter.active {
+  background: var(--green);
+  color: white;
+}
+
+.events-section h2 { margin-bottom: 1.5rem; }
+
+.events-grid .event-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.events-grid .event-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: .5rem;
+}
+
+.events-grid .event-content p,
+.events-grid .event-content h3 { margin: 0; }
+
+.events-grid .event-content .btn {
+  margin-top: auto;
+  align-self: stretch;
+}
+
+[hidden] { display: none !important; }
+
+@media (max-width: 700px) {
+  .event-tools { grid-template-columns: 1fr; }
+  .event-filters { gap: .5rem; }
+}
