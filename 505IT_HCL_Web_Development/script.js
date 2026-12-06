@@ -87,6 +87,7 @@ if (search && cards.length) {
 }
 
 
+
 /* Events Search and Filters */
 
 {
@@ -135,3 +136,74 @@ if (search && cards.length) {
     });
   }
 }
+
+
+
+/* Event Booking */
+
+{
+  const form = document.querySelector("#booking-form");
+
+  if (form) {
+    const events = {
+      yoga: {
+        name: "Community Yoga",
+        date: "12 December 2026",
+        venue: "Community Centre"
+      },
+      workshop: {
+        name: "Wellbeing Workshop",
+        date: "13 December 2026",
+        venue: "Community Hub"
+      },
+      family: {
+        name: "Family Activity Day",
+        date: "19 December 2026",
+        venue: "Community Centre"
+      },
+      creative: {
+        name: "Creative Community Workshop",
+        date: "20 December 2026",
+        venue: "Community Hub"
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const eventId = params.get("event");
+    const event = events[eventId];
+    const status = document.querySelector("#booking-status");
+
+    if (!event) {
+      document.querySelector("#selected-event-name").textContent =
+        "No event selected";
+      document.querySelector("#selected-event-date").textContent = "";
+      document.querySelector("#selected-event-venue").textContent = "";
+      form.hidden = true;
+    } else {
+      document.querySelector("#selected-event-name").textContent =
+        event.name;
+      document.querySelector("#selected-event-date").textContent =
+        "📅 " + event.date;
+      document.querySelector("#selected-event-venue").textContent =
+        "📍 " + event.venue;
+
+      form.addEventListener("submit", e => {
+        e.preventDefault();
+
+        if (!form.reportValidity()) return;
+
+        status.hidden = false;
+        status.textContent =
+          "✓ Demonstration form completed for " + event.name +
+          ". No real booking has been created.";
+        form.reset();
+        status.focus();
+      });
+    }
+  }
+}
+
+
+
+
+
