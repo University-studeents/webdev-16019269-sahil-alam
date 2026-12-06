@@ -178,7 +178,9 @@ a { color: var(--green); }
 
 /* Mobile */
 @media (max-width: 700px) {
-  .nav-container { flex-wrap: wrap; }
+  .nav-container { 
+    display: flex;
+    flex-wrap: wrap; }
 
   .menu-toggle {
     display: block;
