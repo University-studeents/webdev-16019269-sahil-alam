@@ -600,4 +600,88 @@ a { color: var(--green); }
 
 
 
+/* Contact & Support Page */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 24px;
+  margin: 2rem 0 3rem;
+  align-items: start;
+}
+
+.contact-card {
+  background: white;
+  padding: 30px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px #00000014;
+}
+
+.contact-card h2 { margin-top: 0; }
+.contact-info { margin: 1.5rem 0; }
+.contact-info h3 { font-size: 1.1rem; margin-bottom: .3rem; }
+.contact-info p { margin-top: 0; color: #486257; }
+
+.support-box {
+  padding: 20px;
+  margin-top: 2rem;
+  background: var(--sage);
+  border-radius: 12px;
+}
+
+.support-box h3 { margin-top: 0; }
+.support-box a { font-weight: 600; }
+
+.form-group { margin-bottom: 1.3rem; }
+.form-group label {
+  display: block;
+  margin-bottom: .5rem;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: white;
+  font: inherit;
+}
+
+.form-group textarea { resize: vertical; }
+#contact-form .btn { width: 100%; border: 0; cursor: pointer; }
+
+#contact-status {
+  padding: 1rem;
+  margin-top: 1rem;
+  background: var(--sage);
+  border-radius: 8px;
+}
+
+.faq-section {
+  padding: 30px;
+  margin-bottom: 4rem;
+  background: var(--sage);
+  border-radius: 16px;
+}
+
+.faq-section details {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+
+.faq-section summary { cursor: pointer; font-weight: 600; }
+.faq-section details p { margin-bottom: 0; }
+
+@media (max-width: 700px) {
+  .contact-grid { grid-template-columns: 1fr; }
+  .contact-card, .faq-section { padding: 20px; }
+}
+
+
 

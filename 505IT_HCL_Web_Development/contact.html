@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact and support information for CommunityConnect.">
+  <title>Contact & Support | CommunityConnect</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="Home.html">Community Connect</a>
+
+      <button class="menu-toggle" type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="main-navigation">☰</button>
+
+      <nav id="main-navigation" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Page heading -->
+    <section class="page-banner">
+      <h1>Contact & Support</h1>
+      <p>Have a question or need assistance?
+         We're here to help you find the right information.</p>
+    </section>
+
+    <div class="contact-grid">
+
+      <!-- Contact information -->
+      <section class="contact-card" aria-labelledby="touch-heading">
+        <h2 id="touch-heading">Get in Touch</h2>
+
+        <div class="contact-info">
+          <h3>✉️ Email Support</h3>
+          <p>Official contact email not provided for this prototype.</p>
+        </div>
+
+        <div class="contact-info">
+          <h3>📞 Phone Support</h3>
+          <p>Official telephone number not provided.</p>
+        </div>
+
+        <div class="contact-info">
+          <h3>🕒 Support Hours</h3>
+          <p>Support hours have not been confirmed.</p>
+        </div>
+
+        <div class="support-box">
+          <h3>Looking for a service?</h3>
+          <p>Browse our community support directory.</p>
+          <a href="services.html">Explore Services →</a>
+        </div>
+
+        <p class="demo-note">
+          CommunityConnect is a student prototype.
+          These are not active contact channels.
+        </p>
+      </section>
+
+      <!-- Contact form -->
+      <section class="contact-card" aria-labelledby="message-heading">
+        <h2 id="message-heading">Send Us a Message</h2>
+        <p>Fields marked * are required.</p>
+
+        <form id="contact-form">
+
+          <div class="form-group">
+            <label for="contact-name">Full Name *</label>
+            <input id="contact-name" name="name" type="text"
+              placeholder="Enter your full name"
+              autocomplete="name" maxlength="100" required>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-email">Email Address *</label>
+            <input id="contact-email" name="email" type="email"
+              placeholder="Enter your email address"
+              autocomplete="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-topic">How can we help? *</label>
+            <select id="contact-topic" name="topic" required>
+              <option value="">Select a topic</option>
+              <option value="services">Finding a Service</option>
+              <option value="events">Events & Registration</option>
+              <option value="general">General Enquiry</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-message">Your Message *</label>
+            <textarea id="contact-message" name="message"
+              rows="5" minlength="10" maxlength="1000"
+              placeholder="Tell us how we can help..." required></textarea>
+          </div>
+
+          <p class="demo-note">
+            Demonstration only. Please do not enter sensitive
+            information. No message will be sent or saved.
+          </p>
+
+          <button class="btn btn-primary" type="submit">
+            Send Message →
+          </button>
+
+          <div id="contact-status" role="status"
+               aria-live="polite" hidden></div>
+        </form>
+      </section>
+    </div>
+
+    <!-- Frequently asked questions -->
+    <section class="faq-section" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Frequently Asked Questions</h2>
+
+      <details>
+        <summary>How do I register for an event?</summary>
+        <p>Visit our Events page, choose an activity
+           and select Register Now.</p>
+      </details>
+
+      <details>
+        <summary>Where can I find wellbeing services?</summary>
+        <p>Visit the Services page to browse or
+           search support categories.</p>
+      </details>
+
+      <details>
+        <summary>Does this website accept real bookings?</summary>
+        <p>No. CommunityConnect is a student project
+           demonstrating a community wellbeing website.</p>
+      </details>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h2>Community Connect</h2>
+        <p>Connecting people with local services,
+           wellbeing activities and community support.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="news.html">Community News</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 CommunityConnect. Student project prototype.</p>
+    </div>
+  </footer>
+</body>
+</html>

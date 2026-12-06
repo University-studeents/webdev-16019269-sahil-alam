@@ -276,4 +276,28 @@ form.addEventListener("submit", e => {
 
 
 
+/* Contact Form - Demonstration */
+
+{
+  const form = document.querySelector("#contact-form");
+  const status = document.querySelector("#contact-status");
+
+  if (form && status) {
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+
+      if (!form.reportValidity()) return;
+
+      status.textContent =
+        "✓ Demonstration completed successfully. " +
+        "No message has been sent or saved.";
+
+      status.hidden = false;
+      form.reset();
+    });
+  }
+}
+
+
+
 
