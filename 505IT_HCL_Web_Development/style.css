@@ -449,3 +449,82 @@ a { color: var(--green); }
   .event-tools { grid-template-columns: 1fr; }
   .event-filters { gap: .5rem; }
 }
+
+
+
+
+/* Event Booking Page */
+
+.back-link {
+  display: inline-block;
+  margin: 1rem 0 1.5rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.booking-card {
+  max-width: 680px;
+  margin: 0 auto 4rem;
+  padding: 2rem;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px #00000014;
+}
+
+.selected-event {
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  background: var(--sage);
+  border-radius: 12px;
+}
+
+.selected-event h2 { margin: .5rem 0; }
+.selected-event p { margin: .35rem 0; }
+
+.form-group { margin-bottom: 1.5rem; }
+
+.form-group label {
+  display: block;
+  margin-bottom: .5rem;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  min-height: 50px;
+  padding: .75rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+}
+
+.form-group input:focus {
+  outline: 3px solid #2563eb;
+  outline-offset: 2px;
+}
+
+#booking-form .btn {
+  width: 100%;
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+}
+
+#booking-status {
+  padding: 1rem;
+  margin-top: 1rem;
+  border-radius: 8px;
+  background: var(--sage);
+}
+
+@media (max-width: 700px) {
+  .booking-card { padding: 1.25rem; }
+  .selected-event { padding: 1rem; }
+}
+
+
+
+
+
