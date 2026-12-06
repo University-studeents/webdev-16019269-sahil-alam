@@ -526,5 +526,78 @@ a { color: var(--green); }
 
 
 
+/* Registration Confirmation */
+
+.confirmation-card {
+  max-width: 680px;
+  margin: 2rem auto 4rem;
+  padding: 2.5rem;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px #00000014;
+  text-align: center;
+}
+
+.confirmation-icon {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: var(--green);
+  color: white;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.confirmation-card h2 {
+  margin: .5rem 0 1rem;
+}
+
+.confirmation-event {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background: var(--sage);
+  border-radius: 12px;
+  text-align: left;
+}
+
+.confirmation-label {
+  font-weight: 600;
+}
+
+.confirmation-event h3 {
+  margin: .5rem 0 1rem;
+  font-size: 1.4rem;
+}
+
+.confirmation-event p {
+  margin: .5rem 0;
+}
+
+.confirmation-card .btn {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+/* Respect the HTML hidden attribute */
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 700px) {
+  .confirmation-card {
+    margin: 1.5rem auto 3rem;
+    padding: 1.5rem;
+  }
+
+  .confirmation-event {
+    padding: 1rem;
+  }
+}
+
+
 
 

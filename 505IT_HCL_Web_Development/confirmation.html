@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CommunityConnect demonstration registration confirmation.">
+  <title>Registration Confirmation | CommunityConnect</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Shared navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="Home.html" class="logo">Community Connect</a>
+
+      <button class="menu-toggle" type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="main-navigation">☰</button>
+
+      <nav id="main-navigation" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="events.html" aria-current="page">Events</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="page-banner">
+      <h1>Registration Confirmation</h1>
+      <p>Review the result of your demonstration registration.</p>
+    </section>
+
+    <!-- Hidden until successful form submission is verified -->
+    <section id="confirmation-success"
+      class="confirmation-card" aria-labelledby="confirmation-heading"
+      hidden>
+
+      <div class="confirmation-icon" aria-hidden="true">✓</div>
+
+      <h2 id="confirmation-heading">Registration Submitted!</h2>
+
+      <p>
+        Your registration form has been completed
+        in this demonstration.
+      </p>
+
+      <div class="confirmation-event">
+        <p class="confirmation-label">Your selected event</p>
+        <h3 id="confirm-event-name"></h3>
+        <p id="confirm-event-date"></p>
+        <p id="confirm-event-time"></p>
+        <p id="confirm-event-venue"></p>
+      </div>
+
+      <p class="demo-note">
+        Student project prototype — no real booking has
+        been created or sent to an organisation.
+      </p>
+
+      <a href="events.html" class="btn btn-primary">
+        Back to Events →
+      </a>
+    </section>
+
+    <!-- Shown when this page is opened directly -->
+    <section id="confirmation-empty" class="confirmation-card" hidden>
+      <h2>No registration to confirm</h2>
+      <p>
+        To see a confirmation, choose an event and
+        complete the demonstration booking form.
+      </p>
+      <a href="events.html" class="btn btn-primary">
+        Browse Events →
+      </a>
+    </section>
+
+  </main>
+
+  <!-- Shared footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <h2>Community Connect</h2>
+        <p>
+          Connecting people with local services,
+          wellbeing activities and community support.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="news.html">Community News</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 CommunityConnect. Student project prototype.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

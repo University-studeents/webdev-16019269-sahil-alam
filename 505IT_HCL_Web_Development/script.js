@@ -187,22 +187,92 @@ if (search && cards.length) {
       document.querySelector("#selected-event-venue").textContent =
         "📍 " + event.venue;
 
-      form.addEventListener("submit", e => {
-        e.preventDefault();
+     
+form.addEventListener("submit", e => {
+    e.preventDefault();
 
-        if (!form.reportValidity()) return;
+    // Check the required form fields.
+    if (!form.reportValidity()) return;
 
-        status.hidden = false;
-        status.textContent =
-          "✓ Demonstration form completed for " + event.name +
-          ". No real booking has been created.";
-        form.reset();
-        status.focus();
-      });
+    // Remember which event was selected.
+    sessionStorage.setItem("confirmedDemoEvent", eventId);
+
+    // Move to the confirmation page.
+    window.location.href = "confirmation.html";
+});
+
     }
   }
 }
 
+
+
+/* Registration Confirmation Page */
+
+{
+    const success = document.querySelector("#confirmation-success");
+    const empty = document.querySelector("#confirmation-empty");
+
+    if (success && empty) {
+
+        const events = {
+            yoga: {
+                name: "Community Yoga",
+                date: "12 December 2026",
+                time: "10:00 AM – 11:30 AM",
+                venue: "Community Centre"
+            },
+
+            workshop: {
+                name: "Wellbeing Workshop",
+                date: "13 December 2026",
+                time: "2:00 PM – 3:30 PM",
+                venue: "Community Hub"
+            },
+
+            family: {
+                name: "Family Activity Day",
+                date: "19 December 2026",
+                time: "11:00 AM – 1:00 PM",
+                venue: "Community Centre"
+            },
+
+            creative: {
+                name: "Creative Community Workshop",
+                date: "20 December 2026",
+                time: "2:00 PM – 4:00 PM",
+                venue: "Community Hub"
+            }
+        };
+
+        // Read the event saved during booking.
+        const eventId = sessionStorage.getItem("confirmedDemoEvent");
+        const selectedEvent = events[eventId];
+
+        // Remove the temporary event information.
+        sessionStorage.removeItem("confirmedDemoEvent");
+
+        if (selectedEvent) {
+
+            document.querySelector("#confirm-event-name").textContent =
+                selectedEvent.name;
+
+            document.querySelector("#confirm-event-date").textContent =
+                "📅 " + selectedEvent.date;
+
+            document.querySelector("#confirm-event-time").textContent =
+                "🕒 " + selectedEvent.time;
+
+            document.querySelector("#confirm-event-venue").textContent =
+                "📍 " + selectedEvent.venue;
+
+            success.hidden = false;
+
+        } else {
+            empty.hidden = false;
+        }
+    }
+}
 
 
 
